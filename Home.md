@@ -6,8 +6,11 @@ Below is a list of the requirements for the project and explanations of how our 
 Of course, there are standard ride sharing apps already, but we wanted something that was specific to those affiliated with GVSU.  GVCarpool offers more of a message board style approach, where students/faculty can offer or request rides at a specific time and place.  Because of this different approach and focus on the Grand Valley community, we believe our app meets innovation requirements.
 ### Base Requirements
 Our app meets the base requirements.  It has a fully functional UI that doesn't crash, it persists data through Firebase, consists of multiple fragments and screens of which data is passed along, and one screen has a scroll-able list of items via RecyclerView.
+### Mobile Backend Integration
+GVCarpool utilizes both Firebase Database and Firebase Storage to persist user data in the cloud as well as to authenticate users.
 ### Network Integration
-### App Integration
+We use both Google's Maps and Places API to meet network requirements of using at least one API.  The user can press the floating action button to search a place and select it, where a marker will be placed on the map and the camera will pan to it.  Upon selecting the marker, a prompt will appear in the bottom right corner that will switch to the Google Maps app and automatically pull up directions.
 ### Advanced Platform Integration
+We meet the advanced platform requirements with the integration of the interactive map as described above in the Network Integration section.  The map also requests location permission and displays the user's current location on startup. In addition, while not using the devices camera, we do pull up the device's on-board storage to select and upload a user's profile picture.
 ### Deployment
 # Contributor Graph
