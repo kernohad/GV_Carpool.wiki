@@ -12,10 +12,10 @@ GVCarpool utilizes both Firebase Database and Firebase Storage to persist user d
 We use both Google's Maps and Places API to meet network requirements of using at least one API.  The user can press the floating action button to search a place and select it, where a marker will be placed on the map and the camera will pan to it.  Upon selecting the marker, a prompt will appear in the bottom right corner that will switch to the Google Maps app and automatically pull up directions.
 ### Advanced Platform Integration
 We meet the advanced platform requirements with the integration of the interactive map as described above in the Network Integration section.  The map also requests location permission and displays the user's current location on startup. In addition, while not using the devices camera, we do pull up the device's on-board storage to select and upload a user's profile picture.
-### Deployment
-#### Active users
+# Deployment
+### Active users
 ![Contributor Graph](https://i.imgur.com/BewYytN.png)
-#### User engagement
+### User engagement
 ![Contributor Graph](https://i.imgur.com/BewYytN.png)
 # Contributor Graph
 ![Contributor Graph](https://i.imgur.com/CDRqffm.png)
