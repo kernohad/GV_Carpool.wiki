@@ -16,6 +16,6 @@ We meet the advanced platform requirements with the integration of the interacti
 ### Active users
 ![Contributor Graph](https://i.imgur.com/BewYytN.png)
 ### User engagement
-![Contributor Graph](https://i.imgur.com/BewYytN.png)
+![Contributor Graph](https://i.imgur.com/roTG5x5.png)
 # Contributor Graph
 ![Contributor Graph](https://i.imgur.com/CDRqffm.png)
