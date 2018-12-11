@@ -27,3 +27,13 @@ Feedback from friends and family whose devices we forced our app upon
 > "Pretty sweet"
 # Contributor Graph
 ![Contributor Graph](https://i.imgur.com/CDRqffm.png)
+# Conclusion
+We learned a lot while working on this project. Kotlin has been a joy to write in, and Firebase made the back-end very simple. Like any project, the more we worked the more we realized we missed during the design phase. 
+
+Due to learning many new tool sets, and limited time during this short, semester project we were unable to finish a few features we think the app should have. 
+
+First, we wanted to add a dashboard screen as one of the main screens in the navigation menu. This dashboard would show the user which rides they have accepted and when their next ride is. 
+
+Second, we would have liked a method of filtering on the main Home screen. Currently we just pull every ride in order that they appear in the Firebase database. The more users this app gets, the more of a mess that main list will become. 
+
+Lastly, we would have liked to add more to the radar screen. Such as the ability to show rides as pins on the map or even for the user to track commutes they often make and then suggest rides they could accept to help them. 
