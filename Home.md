@@ -17,5 +17,9 @@ We meet the advanced platform requirements with the integration of the interacti
 ![Active users](https://i.imgur.com/BewYytN.png)
 ### User engagement
 ![User engagement](https://i.imgur.com/roTG5x5.png)
+### Feedback
+Feedback from friends and family whose devices we forced our app upon
+> "It feels like an actual, usable app"
+> "Pretty sweet"
 # Contributor Graph
 ![Contributor Graph](https://i.imgur.com/CDRqffm.png)
