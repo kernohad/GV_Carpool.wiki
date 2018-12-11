@@ -15,7 +15,7 @@ We meet the advanced platform requirements with the integration of the interacti
 ### Third-Party Libraries
 We also used a couple third-party libraries for a little less work, and cleaner look. One of them was for a Date/Time picker for the "When:" field in the New Ride Form. [This](https://github.com/Kunzisoft/Android-SwitchDateTimePicker) library gave us a super clean, easy to use Date/Time GUI.
 
-Another library we used .... TODO
+Another library we used was [Picasso](http://square.github.io/picasso/), an Image downloading and caching library for Android.  With Picasso, we were able to pull user's profile pictures down from Firebase and load them into an ImageView with a single line of code.
 # Deployment
 ### Active users
 ![Active users](https://i.imgur.com/BewYytN.png)
