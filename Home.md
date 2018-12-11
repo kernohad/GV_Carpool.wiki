@@ -14,9 +14,10 @@ We use both Google's Maps and Places API to meet network requirements of using a
 We meet the advanced platform requirements with the integration of the interactive map as described above in the Network Integration section.  The map also requests location permission and displays the user's current location on startup. In addition, while not using the devices camera, we do pull up the device's on-board storage to select and upload a user's profile picture.
 ### Third-Party Libraries
 We also used a couple third-party libraries for a little less work, and cleaner look. One of them was for a Date/Time picker for the "When:" field in the New Ride Form. This library gave us a super clean, easy to use Date/Time GUI.
+
 (Reference: https://github.com/Kunzisoft/Android-SwitchDateTimePicker)
 
-Another .... TODO
+Another library we used .... TODO
 # Deployment
 ### Active users
 ![Active users](https://i.imgur.com/BewYytN.png)
